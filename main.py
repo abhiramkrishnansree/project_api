@@ -57,3 +57,5 @@ def add_student(id: int, name: str, department: str):
     db.commit()
 
     return {"message": "Student added successfully"}
+
+#this is the end
